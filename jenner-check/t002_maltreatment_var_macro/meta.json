@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_maltreatment_var_macro",
+  "source_file": "CODE/pre-processing.sas",
+  "source_blob_sha": "a2ccd1f4c4a61e75efc84248c11de7cdbdaddc63",
+  "source_commit": "ab0ea5c4991cbf257272a9847fad18578c53f651",
+  "tier": "mock_data",
+  "notes": "Author's childhood-maltreatment scoring: the %var recode macro and the CHPN/CHVB/CHPA/CHSA/CHEN derivations plus the CHPNA and CHVAEN composites. The confidential NESARC items (N13Q1x/N13Q2x/N13Q3x) are supplied by a 15-row synthetic stand-in (autoexec.sas datalines) covering never-to-very-often codes and the 9=unknown code; the scoring logic and macro are unchanged. PROC PRINT/FREQ summarize the scored categories."
+}

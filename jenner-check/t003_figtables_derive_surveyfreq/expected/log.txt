@@ -1,0 +1,29 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 200.
+NOTE: DATA mydata_bmi0821
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote mydata_bmi0821 (30 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mydata
+
+
+NOTE: Read 30 rows from mydata_bmi0821.
+NOTE: Wrote mydata (30 rows, 38 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYFREQ data=mydata
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_obese_childabuse.spec.json
+NOTE: ODS plot written: freq_stress.spec.json
+NOTE: PROC FREQ statement used.

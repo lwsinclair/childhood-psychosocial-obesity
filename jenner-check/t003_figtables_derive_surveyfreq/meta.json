@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_figtables_derive_surveyfreq",
+  "source_file": "CODE/figures-tables.sas",
+  "source_blob_sha": "fb3325c48e1c64764b02cb7a3caaa2c7ebb61516",
+  "source_commit": "ab0ea5c4991cbf257272a9847fad18578c53f651",
+  "tier": "mock_data",
+  "notes": "Author's figure/table derivation DATA step (obese, severeobese, childabuse, parentdeath, parentdivorce, earlykid1, the mdd_anxiety_ptsd18 / aud_dud_tud18 composites and the additive stress index) followed by the Table 1 complex-survey crosstab. The confidential preprocessing output nesarc1.mydata_bmi0821 is replaced by a 30-row synthetic stand-in (autoexec.sas datalines) carrying the survey design (VARSTRAT/VARUNIT/AUDWEIGHT), bmi2, sex and stressor items; derivation logic and the PROC SURVEYFREQ (strata/cluster/weight, Rao-Scott chisq) are unchanged. Reproducible across repeated runs."
+}

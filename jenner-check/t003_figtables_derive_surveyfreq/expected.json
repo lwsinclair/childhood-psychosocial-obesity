@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T23:22:31.036415Z",
+  "_captured_run_id": "r_019edd0aad2677c08d0e979b774162ca",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mydata (30 rows, 38 columns).",
+    "NOTE: PROC SURVEYFREQ completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

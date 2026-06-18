@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_preproc_recode_macro",
+  "source_file": "CODE/pre-processing.sas",
+  "source_blob_sha": "a2ccd1f4c4a61e75efc84248c11de7cdbdaddc63",
+  "source_commit": "ab0ea5c4991cbf257272a9847fad18578c53f651",
+  "tier": "mock_data",
+  "notes": "Author's pre-processing DATA step: BMI computation, age1/edu1/edu2/edu3/earlykid recoding, and the %NEW1 'disorder before age 18' macro. The confidential NESARC libname dataset is replaced by a 30-row synthetic stand-in (autoexec.sas datalines) matching the columns the recoding reads; logic and macro definition are unchanged. PROC PRINT/MEANS/FREQ summarize the recoded output."
+}

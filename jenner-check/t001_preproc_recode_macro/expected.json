@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-18T23:19:58.329543Z",
+  "_captured_run_id": "r_019edd08307e784284db4e02636de873",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mydata_bmi (30 rows, 24 columns).",
+    "NOTE: Read 30 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

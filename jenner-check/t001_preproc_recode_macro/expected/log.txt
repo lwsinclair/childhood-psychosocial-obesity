@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA test1
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote test1 (30 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA mydata_bmi
+
+
+NOTE: Read 30 rows from test1.
+NOTE: Wrote mydata_bmi (30 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=mydata_bmi
+
+NOTE: PROC PRINT completed: 10 observations printed, 12 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_bmi1.spec.json
+NOTE: ODS plot written: freq_overweight.spec.json
+NOTE: ODS plot written: freq_mosaic_age1_edu2.spec.json
+NOTE: PROC FREQ statement used.
